@@ -1,0 +1,67 @@
+[Version]
+Signature="$WINDOWS NT$"
+Class=HIDClass
+ClassGuid={745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Provider=%ProviderName%
+CatalogFile=analogHandbrake.cat
+DriverVer=11/14/2025,1.0.0.0
+
+[DestinationDirs]
+DefaultDestDir = 12
+
+[Manufacturer]
+%ManufacturerName%=Standard,NTamd64
+
+[Standard.NTamd64]
+; Replace VID_XXXX&PID_YYYY with the actual Vendor ID and Product ID of your handbrake device
+; Based on connected HID devices, likely VID_1A86&PID_6D3A for your handbrake
+%DeviceDesc%=analogHandbrake, HID\VID_1A86&PID_6D3A
+
+[analogHandbrake.NT]
+CopyFiles=Drivers_Dir
+
+[analogHandbrake.NT.HW]
+AddReg=analogHandbrake.NT.AddReg
+
+[analogHandbrake.NT.AddReg]
+HKR,,"UpperFilters",0x00010000,"analogHandbrake"
+
+; Default configuration values
+HKR,,Deadzone,0x00010001,0
+HKR,,Sensitivity,0x00010001,100
+HKR,,Invert,0x00010001,0
+
+;-------------- Service installation
+[analogHandbrake.NT.Services]
+AddService = analogHandbrake,%SPSVCINST_ASSOCSERVICE%, analogHandbrake_Service_Inst
+
+; -------------- analogHandbrake driver install sections
+[analogHandbrake_Service_Inst]
+DisplayName    = %analogHandbrake.SVCDESC%
+ServiceType    = 1               ; SERVICE_KERNEL_DRIVER
+StartType      = 3               ; SERVICE_DEMAND_START
+ErrorControl   = 1               ; SERVICE_ERROR_NORMAL
+ServiceBinary  = %12%\analogHandbrake.sys
+
+[analogHandbrake.NT.Wdf]
+KmdfService =  analogHandbrake, analogHandbrake_wdfsect
+
+[analogHandbrake_wdfsect]
+KmdfLibraryVersion = 1.15
+
+[Drivers_Dir]
+analogHandbrake.sys
+
+[SourceDisksNames]
+1 = %DiskId1%,,,""
+
+[SourceDisksFiles]
+analogHandbrake.sys=1,,
+
+[Strings]
+SPSVCINST_ASSOCSERVICE= 0x00000002
+ProviderName="analogHandbrake"
+ManufacturerName="analogHandbrake"
+DeviceDesc="Analog Handbrake Filter Driver"
+analogHandbrake.SVCDESC = "Analog Handbrake Filter Service"
+DiskId1="Analog Handbrake Filter Driver Installation Disk"

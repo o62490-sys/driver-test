@@ -1,0 +1,129 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="700" d:DesignHeight="600"
+        x:Class="HandBrakeControlPanel.MainWindow"
+        Title="HandBrake Control Panel" Height="600" Width="700">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="150"/>
+        </Grid.RowDefinitions>
+
+        <!-- Connection Status -->
+        <Border Grid.Row="0" Background="Red" Margin="10,5" CornerRadius="3">
+            <TextBlock x:Name="ConnectionStatusText" Text="Checking device connection..." Foreground="White" FontWeight="Bold" Margin="10,5" HorizontalAlignment="Center"/>
+        </Border>
+
+        <!-- Main Tabs -->
+        <TabControl Grid.Row="1" Margin="10">
+            <TabItem Header="Settings">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Grid.Row="0" Text="Deadzone:" Margin="0,0,0,5"/>
+                    <Slider x:Name="DeadzoneSlider" Grid.Row="1" Minimum="0" Maximum="511" Value="0" Margin="0,0,0,10"/>
+                    <TextBlock x:Name="DeadzoneValue" Grid.Row="2" Text="0" Margin="0,0,0,15"/>
+
+                    <TextBlock Grid.Row="3" Text="Sensitivity:" Margin="0,0,0,5"/>
+                    <Slider x:Name="SensitivitySlider" Grid.Row="4" Minimum="0.1" Maximum="5.0" Value="1.0" Margin="0,0,0,10"/>
+                    <TextBlock x:Name="SensitivityValue" Grid.Row="5" Text="1.0" Margin="0,0,0,15"/>
+
+                    <CheckBox x:Name="InvertCheckBox" Grid.Row="6" Content="Invert Axis" Margin="0,0,0,5"/>
+                    <CheckBox x:Name="AxisOnlyModeCheckBox" Grid.Row="7" Content="Axis Only Mode" Margin="0,0,0,140"/>
+                    <CheckBox x:Name="VirtualDeviceModeCheckBox" Grid.Row="8" Content="Virtual Device Mode (Creates virtual joystick for games)" Margin="0,0,0,70"/>
+
+                    <Button x:Name="ApplyButton" Grid.Row="9" Content="Apply Settings" Width="120" Margin="450,-50,0,10" HorizontalAlignment="Left" Click="ApplyButton_Click"/>
+                    <Button x:Name="RefreshButton" Grid.Row="9" Content="Refresh" Width="80" HorizontalAlignment="Right" Click="RefreshButton_Click"/>
+                </Grid>
+            </TabItem>
+
+            <TabItem Header="Test">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Grid.Row="0" Text="Input Value (0-1023):" Margin="0,0,0,5"/>
+                    <TextBox x:Name="InputTextBox" Grid.Row="1" Text="512" Margin="0,0,0,10"/>
+
+                    <TextBlock Grid.Row="2" Text="Output Value:" Margin="0,0,0,5"/>
+                    <TextBlock x:Name="OutputTextBox" Grid.Row="3" Text="0" FontSize="16" FontWeight="Bold" Margin="100,0,0,10"/>
+                    <Button x:Name="TestButton" Grid.Row="4" Content="Test Value" Width="100" HorizontalAlignment="Left" Click="TestButton_Click"/>
+                </Grid>
+            </TabItem>
+
+            <TabItem Header="Calibration">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Grid.Row="0" Text="Current Value:" Margin="0,0,0,5"/>
+                    <TextBlock x:Name="CurrentValueText" Grid.Row="1" Text="0" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+
+                    <TextBlock Grid.Row="2" x:Name="CalibrationStatsText" Text="Min: 0, Max: 0, Range: 0" Margin="0,0,0,10"/>
+
+                    <Button x:Name="StartMonitoringButton" Grid.Row="3" Content="Start Monitoring" Width="120" HorizontalAlignment="Left" Click="StartMonitoringButton_Click"/>
+                    <Button x:Name="StopMonitoringButton" Grid.Row="3" Content="Stop Monitoring" Width="120" HorizontalAlignment="Center" Click="StopMonitoringButton_Click"/>
+                    <Button x:Name="AutoDeadzoneButton" Grid.Row="3" Content="Auto Deadzone" Width="120" HorizontalAlignment="Right" Click="AutoDeadzoneButton_Click"/>
+                </Grid>
+            </TabItem>
+
+            <TabItem Header="Profiles">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Grid.Row="0" Text="Profile Name:" Margin="0,0,0,5"/>
+                    <TextBox x:Name="ProfileNameTextBox" Grid.Row="1" Text="" Margin="0,0,0,10"/>
+
+                    <ComboBox x:Name="ProfilesComboBox" Grid.Row="2" Margin="0,0,0,10" SelectionChanged="ProfilesComboBox_SelectionChanged"/>
+
+                    <Button x:Name="SaveProfileButton" Grid.Row="3" Content="Save Profile" Width="100" HorizontalAlignment="Left" Click="SaveProfileButton_Click"/>
+                    <Button x:Name="LoadProfileButton" Grid.Row="3" Content="Load Profile" Width="100" HorizontalAlignment="Center" Click="LoadProfileButton_Click"/>
+                    <Button x:Name="DeleteProfileButton" Grid.Row="3" Content="Delete Profile" Width="100" HorizontalAlignment="Right" Click="DeleteProfileButton_Click"/>
+                </Grid>
+            </TabItem>
+        </TabControl>
+
+        <!-- Debug Log Area -->
+        <Border Grid.Row="2" BorderBrush="Gray" BorderThickness="1" Margin="10,0,10,10" CornerRadius="3">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <TextBlock Grid.Row="0" Text="Debug Log" FontWeight="Bold" Margin="5" HorizontalAlignment="Left"/>
+                <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                    <TextBox x:Name="DebugLogTextBox" IsReadOnly="True" TextWrapping="Wrap" FontFamily="Consolas" FontSize="10" Background="Black" Foreground="White"/>
+                </ScrollViewer>
+
+                <Button x:Name="ClearDebugButton" Grid.Row="2" Content="Clear Log" Width="80" HorizontalAlignment="Right" Margin="0,5,0,5" Click="ClearDebugButton_Click"/>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

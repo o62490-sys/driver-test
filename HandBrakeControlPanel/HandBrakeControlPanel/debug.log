@@ -1,0 +1,509 @@
+=== APPLICATION EXITED NORMALLY ===
+=== PROGRAM STARTED ===
+Args: 
+Environment: GUI-capable
+Force console: False, Force GUI: False
+useGui: True, isHeadless: False, forceConsole: False, forceGui: False
+=== ATTEMPTING GUI MODE ===
+=== BUILDING AVALONIA APP ===
+=== STARTING WITH CLASSIC DESKTOP LIFETIME ===
+=== APP INITIALIZE STARTED ===
+=== APP INITIALIZE COMPLETED ===
+=== FRAMEWORK INITIALIZATION STARTED ===
+=== CREATING MAIN WINDOW ===
+=== MainWindow constructor called ===
+=== LOADING XAML ===
+=== XAML loaded ===
+=== EVENT HANDLERS REGISTERED ===
+=== MainWindow constructor completed ===
+=== MAIN WINDOW CREATED ===
+=== FRAMEWORK INITIALIZATION COMPLETED ===
+=== ONOPENED OVERRIDE CALLED ===
+=== INITIALIZE WINDOW STARTED ===
+=== CHECKING CONTROLS AVAILABILITY ===
+DebugLogTextBox: False
+DeadzoneSlider: False
+SensitivitySlider: False
+ConnectionStatusText: False
+=== INITIALIZING DEBUG LOGGER ===
+=== DEBUG LOGGER INITIALIZATION FAILED ===
+=== BINDING SLIDER EVENTS ===
+DeadzoneSlider is null - cannot bind event
+SensitivitySlider is null - cannot bind event
+=== CALLING OPEN DEVICE ===
+=== OPEN DEVICE COMPLETED ===
+=== CALLING REFRESH CONFIGURATION ===
+=== REFRESH CONFIGURATION COMPLETED ===
+=== VIRTUAL DEVICE NOT ENABLED ===
+=== INITIALIZE WINDOW COMPLETED SUCCESSFULLY ===
+=== PROGRAM STARTED ===
+Args: 
+Environment: GUI-capable
+Force console: False, Force GUI: False
+useGui: True, isHeadless: False, forceConsole: False, forceGui: False
+=== ATTEMPTING GUI MODE ===
+=== BUILDING AVALONIA APP ===
+=== STARTING WITH CLASSIC DESKTOP LIFETIME ===
+=== APP INITIALIZE STARTED ===
+=== APP INITIALIZE COMPLETED ===
+=== FRAMEWORK INITIALIZATION STARTED ===
+=== CREATING MAIN WINDOW ===
+=== MainWindow constructor called ===
+=== LOADING XAML ===
+=== XAML loaded ===
+=== EVENT HANDLERS REGISTERED ===
+=== MainWindow constructor completed ===
+=== MAIN WINDOW CREATED ===
+=== FRAMEWORK INITIALIZATION COMPLETED ===
+=== ONOPENED OVERRIDE CALLED ===
+=== INITIALIZE WINDOW STARTED ===
+=== CHECKING CONTROLS AVAILABILITY ===
+DebugLogTextBox: False
+DeadzoneSlider: False
+SensitivitySlider: False
+ConnectionStatusText: False
+=== INITIALIZING DEBUG LOGGER ===
+=== DEBUG LOGGER INITIALIZATION FAILED ===
+=== BINDING SLIDER EVENTS ===
+DeadzoneSlider is null - cannot bind event
+SensitivitySlider is null - cannot bind event
+=== CALLING OPEN DEVICE ===
+=== OPEN DEVICE COMPLETED ===
+=== CALLING REFRESH CONFIGURATION ===
+=== REFRESH CONFIGURATION COMPLETED ===
+=== VIRTUAL DEVICE NOT ENABLED ===
+=== INITIALIZE WINDOW COMPLETED SUCCESSFULLY ===
+=== INITIALIZE WINDOW STARTED ===
+=== CHECKING CONTROLS AVAILABILITY ===
+DebugLogTextBox: False
+DeadzoneSlider: False
+SensitivitySlider: False
+ConnectionStatusText: False
+=== INITIALIZING DEBUG LOGGER ===
+=== DEBUG LOGGER INITIALIZATION FAILED ===
+=== BINDING SLIDER EVENTS ===
+DeadzoneSlider is null - cannot bind event
+SensitivitySlider is null - cannot bind event
+=== CALLING OPEN DEVICE ===
+=== OPEN DEVICE COMPLETED ===
+=== CALLING REFRESH CONFIGURATION ===
+=== REFRESH CONFIGURATION COMPLETED ===
+=== VIRTUAL DEVICE NOT ENABLED ===
+=== INITIALIZE WINDOW COMPLETED SUCCESSFULLY ===
+=== APPLICATION EXITED NORMALLY ===
+=== PROGRAM STARTED ===
+Args: --console
+Environment: GUI-capable
+Force console: True, Force GUI: False
+useGui: False, isHeadless: False, forceConsole: True, forceGui: False
+=== USING CONSOLE MODE ===
+=== CALLING RUN CONSOLE MODE ===
+
+🖥️ HandBrake Control Panel - Console Mode
+=========================================
+
+Available commands:
+  --help, -h    Show this help
+  --test, -t    Test device connection
+
+=== DEFAULT: TESTING DEVICE CONNECTION ===
+
+🔍 Testing HandBrake Device Connection
+=====================================
+
+🎮 Attempting to connect to handbrake device...
+Trying control device: \\.\analogHandbrake
+❌ Control device not available (Error: 0x00000002)
+Trying fallback HID device: \\.\HID#VID_1A86&PID_6D3A#6&1b037150&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}
+✅ Successfully connected to HID device: \\.\HID#VID_1A86&PID_6D3A#6&1b037150&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}
+
+🔧 Testing configuration read...
+=== RUN CONSOLE MODE COMPLETED ===
+=== PROGRAM STARTED ===
+Args: --console
+Environment: GUI-capable
+Force console: True, Force GUI: False
+useGui: False, isHeadless: False, forceConsole: True, forceGui: False
+=== USING CONSOLE MODE ===
+=== CALLING RUN CONSOLE MODE ===
+
+🖥️ HandBrake Control Panel - Console Mode
+=========================================
+
+Available commands:
+  --help, -h    Show this help
+  --test, -t    Test device connection
+
+=== DEFAULT: SHOWING BASIC INFO ===
+=== RUN CONSOLE MODE COMPLETED ===
+=== PROGRAM STARTED ===
+Args: --console
+Environment: GUI-capable
+Force console: True, Force GUI: False
+useGui: False, isHeadless: False, forceConsole: True, forceGui: False
+=== USING CONSOLE MODE ===
+=== CALLING RUN CONSOLE MODE ===
+
+🖥️ HandBrake Control Panel - Console Mode
+=========================================
+
+Available commands:
+  --help, -h    Show this help
+  --test, -t    Test device connection
+
+=== DEFAULT: SHOWING BASIC INFO ===
+Current directory: C:\Users\pfff\Tests\..Tests\handbrake\HandBrakeControlPanel\HandBrakeControlPanel
+OS: Microsoft Windows NT 10.0.26100.0
+.NET Version: 9.0.10
+Command line: C:\Users\pfff\Tests\..Tests\handbrake\HandBrakeControlPanel\HandBrakeControlPanel\bin\Debug\net9.0\HandBrakeControlPanel.dll --console
+=== RUN CONSOLE MODE COMPLETED ===
+=== PROGRAM STARTED ===
+Args: --console
+Environment: GUI-capable
+Force console: True, Force GUI: False
+useGui: False, isHeadless: False, forceConsole: True, forceGui: False
+=== USING CONSOLE MODE ===
+=== CALLING RUN CONSOLE MODE ===
+
+🖥️ HandBrake Control Panel - Console Mode
+=========================================
+
+Available commands:
+  --help, -h    Show this help
+  --test, -t    Test device connection
+
+=== DEFAULT: SHOWING BASIC INFO ===
+Current directory: C:\Users\pfff\Tests\..Tests\handbrake\HandBrakeControlPanel\HandBrakeControlPanel
+OS: Microsoft Windows NT 10.0.26100.0
+.NET Version: 9.0.10
+Command line: C:\Users\pfff\Tests\..Tests\handbrake\HandBrakeControlPanel\HandBrakeControlPanel\bin\Debug\net9.0\HandBrakeControlPanel.dll --console
+=== RUN CONSOLE MODE COMPLETED ===
+=== PROGRAM STARTED ===
+Args: --console, --test
+Environment: GUI-capable
+Force console: True, Force GUI: False
+useGui: False, isHeadless: False, forceConsole: True, forceGui: False
+=== USING CONSOLE MODE ===
+=== CALLING RUN CONSOLE MODE ===
+
+🖥️ HandBrake Control Panel - Console Mode
+=========================================
+
+Available commands:
+  --help, -h    Show this help
+  --test, -t    Test device connection
+
+=== TEST MODE REQUESTED ===
+
+🔍 Testing HandBrake Device Connection
+=====================================
+
+🎮 Attempting to connect to handbrake device...
+Trying control device: \\.\analogHandbrake
+❌ Control device not available (Error: 0x00000002)
+Trying fallback HID device: \\.\HID#VID_1A86&PID_6D3A#6&1b037150&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}
+✅ Successfully connected to HID device: \\.\HID#VID_1A86&PID_6D3A#6&1b037150&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}
+
+🔧 Testing configuration read...
+=== RUN CONSOLE MODE COMPLETED ===
+=== CONSOLE MODE EXITING ===
+=== PROGRAM STARTED ===
+Args: --console
+Environment: GUI-capable
+Force console: True, Force GUI: False
+useGui: False, isHeadless: False, forceConsole: True, forceGui: False
+=== USING CONSOLE MODE ===
+=== CALLING RUN CONSOLE MODE ===
+
+🖥️ HandBrake Control Panel - Console Mode
+=========================================
+
+Available commands:
+  --help, -h    Show this help
+  --test, -t    Test device connection
+
+=== DEFAULT: SHOWING BASIC INFO ===
+Current directory: C:\Users\pfff\Tests\..Tests\handbrake\HandBrakeControlPanel\HandBrakeControlPanel
+OS: Microsoft Windows NT 10.0.26100.0
+.NET Version: 9.0.10
+Command line: C:\Users\pfff\Tests\..Tests\handbrake\HandBrakeControlPanel\HandBrakeControlPanel\bin\Debug\net9.0\HandBrakeControlPanel.dll --console
+=== RUN CONSOLE MODE COMPLETED ===
+=== CONSOLE MODE RUNNING INDEFINITELY ===
+=== PROGRAM STARTED ===
+Args: --console
+Environment: GUI-capable
+Force console: True, Force GUI: False
+useGui: False, isHeadless: False, forceConsole: True, forceGui: False
+=== USING CONSOLE MODE ===
+=== CALLING RUN CONSOLE MODE ===
+RunConsoleMode args: --console
+=== DEFAULT: SHOWING BASIC INFO ===
+Current directory: C:\Users\pfff\Tests\..Tests\handbrake\HandBrakeControlPanel\HandBrakeControlPanel
+OS: Microsoft Windows NT 10.0.26100.0
+.NET Version: 9.0.10
+Command line: C:\Users\pfff\Tests\..Tests\handbrake\HandBrakeControlPanel\HandBrakeControlPanel\bin\Debug\net9.0\HandBrakeControlPanel.dll --console
+=== RUN CONSOLE MODE COMPLETED ===
+=== CONSOLE MODE RUNNING INDEFINITELY ===
+=== PROGRAM STARTED ===
+Args: --console
+Environment: GUI-capable
+Force console: True, Force GUI: False
+useGui: False, isHeadless: False, forceConsole: True, forceGui: False
+=== USING CONSOLE MODE ===
+=== CALLING RUN CONSOLE MODE ===
+RunConsoleMode args: --console
+=== RUNNING AUTOMATIC DEVICE TEST ===
+
+🔍 Testing HandBrake Device Connection
+=====================================
+
+🎮 Attempting to connect to handbrake device...
+Trying control device: \\.\analogHandbrake
+❌ Control device not available (Error: 0x00000002)
+Trying fallback HID device: \\.\HID#VID_1A86&PID_6D3A#6&1b037150&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}
+✅ Successfully connected to HID device: \\.\HID#VID_1A86&PID_6D3A#6&1b037150&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}
+
+🔧 Testing configuration read...
+=== RUN CONSOLE MODE COMPLETED ===
+=== CONSOLE MODE RUNNING INDEFINITELY ===
+=== PROGRAM STARTED ===
+Args: 
+Environment: GUI-capable
+Force console: False, Force GUI: False
+useGui: True, isHeadless: False, forceConsole: False, forceGui: False
+=== ATTEMPTING GUI MODE ===
+=== BUILDING AVALONIA APP ===
+=== STARTING WITH CLASSIC DESKTOP LIFETIME ===
+=== APP INITIALIZE STARTED ===
+=== APP INITIALIZE COMPLETED ===
+=== FRAMEWORK INITIALIZATION STARTED ===
+=== CREATING MAIN WINDOW ===
+=== MainWindow constructor called ===
+=== LOADING XAML ===
+=== XAML loaded ===
+=== EVENT HANDLERS REGISTERED ===
+=== MainWindow constructor completed ===
+=== MAIN WINDOW CREATED ===
+=== FRAMEWORK INITIALIZATION COMPLETED ===
+=== ONOPENED OVERRIDE CALLED ===
+=== INITIALIZE WINDOW STARTED ===
+=== CHECKING CONTROLS AVAILABILITY ===
+DebugLogTextBox: False
+DeadzoneSlider: False
+SensitivitySlider: False
+ConnectionStatusText: False
+=== INITIALIZING DEBUG LOGGER ===
+=== DEBUG LOGGER INITIALIZATION FAILED ===
+=== BINDING SLIDER EVENTS ===
+DeadzoneSlider is null - cannot bind event
+SensitivitySlider is null - cannot bind event
+=== CALLING OPEN DEVICE ===
+=== OPEN DEVICE COMPLETED ===
+=== CALLING REFRESH CONFIGURATION ===
+=== REFRESH CONFIGURATION COMPLETED ===
+=== VIRTUAL DEVICE NOT ENABLED ===
+=== INITIALIZE WINDOW COMPLETED SUCCESSFULLY ===
+=== INITIALIZE WINDOW STARTED ===
+=== CHECKING CONTROLS AVAILABILITY ===
+DebugLogTextBox: False
+DeadzoneSlider: False
+SensitivitySlider: False
+ConnectionStatusText: False
+=== INITIALIZING DEBUG LOGGER ===
+=== DEBUG LOGGER INITIALIZATION FAILED ===
+=== BINDING SLIDER EVENTS ===
+DeadzoneSlider is null - cannot bind event
+SensitivitySlider is null - cannot bind event
+=== CALLING OPEN DEVICE ===
+=== OPEN DEVICE COMPLETED ===
+=== CALLING REFRESH CONFIGURATION ===
+=== REFRESH CONFIGURATION COMPLETED ===
+=== VIRTUAL DEVICE NOT ENABLED ===
+=== INITIALIZE WINDOW COMPLETED SUCCESSFULLY ===
+=== APPLICATION EXITED NORMALLY ===
+=== PROGRAM STARTED ===
+Args: 
+Environment: GUI-capable
+Force console: False, Force GUI: False
+useGui: True, isHeadless: False, forceConsole: False, forceGui: False
+=== ATTEMPTING GUI MODE ===
+=== BUILDING AVALONIA APP ===
+=== STARTING WITH CLASSIC DESKTOP LIFETIME ===
+=== APP INITIALIZE STARTED ===
+=== APP INITIALIZE COMPLETED ===
+=== FRAMEWORK INITIALIZATION STARTED ===
+=== CREATING MAIN WINDOW ===
+=== MainWindow constructor called ===
+=== LOADING XAML ===
+=== XAML loaded ===
+=== EVENT HANDLERS REGISTERED ===
+=== MainWindow constructor completed ===
+=== MAIN WINDOW CREATED ===
+=== FRAMEWORK INITIALIZATION COMPLETED ===
+=== ONOPENED OVERRIDE CALLED ===
+=== INITIALIZE WINDOW STARTED ===
+=== CHECKING CONTROLS AVAILABILITY ===
+DebugLogTextBox: False
+DeadzoneSlider: False
+SensitivitySlider: False
+ConnectionStatusText: False
+=== INITIALIZING DEBUG LOGGER ===
+=== DEBUG LOGGER INITIALIZATION FAILED ===
+=== BINDING SLIDER EVENTS ===
+DeadzoneSlider is null - cannot bind event
+SensitivitySlider is null - cannot bind event
+=== CALLING OPEN DEVICE ===
+=== OPEN DEVICE COMPLETED ===
+=== CALLING REFRESH CONFIGURATION ===
+=== REFRESH CONFIGURATION COMPLETED ===
+=== VIRTUAL DEVICE NOT ENABLED ===
+=== INITIALIZE WINDOW COMPLETED SUCCESSFULLY ===
+=== INITIALIZE WINDOW STARTED ===
+=== CHECKING CONTROLS AVAILABILITY ===
+DebugLogTextBox: False
+DeadzoneSlider: False
+SensitivitySlider: False
+ConnectionStatusText: False
+=== INITIALIZING DEBUG LOGGER ===
+=== DEBUG LOGGER INITIALIZATION FAILED ===
+=== BINDING SLIDER EVENTS ===
+DeadzoneSlider is null - cannot bind event
+SensitivitySlider is null - cannot bind event
+=== CALLING OPEN DEVICE ===
+=== OPEN DEVICE COMPLETED ===
+=== CALLING REFRESH CONFIGURATION ===
+=== REFRESH CONFIGURATION COMPLETED ===
+=== VIRTUAL DEVICE NOT ENABLED ===
+=== INITIALIZE WINDOW COMPLETED SUCCESSFULLY ===
+=== PROGRAM STARTED ===
+Args: 
+Environment: GUI-capable
+Force console: False, Force GUI: False
+useGui: True, isHeadless: False, forceConsole: False, forceGui: False
+=== ATTEMPTING GUI MODE ===
+=== BUILDING AVALONIA APP ===
+=== STARTING WITH CLASSIC DESKTOP LIFETIME ===
+=== APP INITIALIZE STARTED ===
+=== APP INITIALIZE COMPLETED ===
+=== FRAMEWORK INITIALIZATION STARTED ===
+=== CREATING MAIN WINDOW ===
+=== MainWindow constructor called ===
+=== LOADING XAML ===
+=== XAML loaded ===
+=== EVENT HANDLERS REGISTERED ===
+=== MainWindow constructor completed ===
+=== MAIN WINDOW CREATED ===
+=== FRAMEWORK INITIALIZATION COMPLETED ===
+=== ONOPENED OVERRIDE CALLED ===
+=== INITIALIZE WINDOW STARTED ===
+=== CHECKING CONTROLS AVAILABILITY ===
+DebugLogTextBox: False
+DeadzoneSlider: False
+SensitivitySlider: False
+ConnectionStatusText: False
+=== INITIALIZING DEBUG LOGGER ===
+=== DEBUG LOGGER INITIALIZATION FAILED ===
+=== BINDING SLIDER EVENTS ===
+DeadzoneSlider is null - cannot bind event
+SensitivitySlider is null - cannot bind event
+=== CALLING OPEN DEVICE ===
+=== OPEN DEVICE COMPLETED ===
+=== CALLING REFRESH CONFIGURATION ===
+=== REFRESH CONFIGURATION COMPLETED ===
+=== VIRTUAL DEVICE NOT ENABLED ===
+=== INITIALIZE WINDOW COMPLETED SUCCESSFULLY ===
+=== INITIALIZE WINDOW STARTED ===
+=== CHECKING CONTROLS AVAILABILITY ===
+DebugLogTextBox: False
+DeadzoneSlider: False
+SensitivitySlider: False
+ConnectionStatusText: False
+=== INITIALIZING DEBUG LOGGER ===
+=== DEBUG LOGGER INITIALIZATION FAILED ===
+=== BINDING SLIDER EVENTS ===
+DeadzoneSlider is null - cannot bind event
+SensitivitySlider is null - cannot bind event
+=== CALLING OPEN DEVICE ===
+=== OPEN DEVICE COMPLETED ===
+=== CALLING REFRESH CONFIGURATION ===
+=== REFRESH CONFIGURATION COMPLETED ===
+=== VIRTUAL DEVICE NOT ENABLED ===
+=== INITIALIZE WINDOW COMPLETED SUCCESSFULLY ===
+=== APPLICATION EXITED NORMALLY ===
+=== PROGRAM STARTED ===
+Args: --console
+Environment: GUI-capable
+Force console: True, Force GUI: False
+useGui: False, isHeadless: False, forceConsole: True, forceGui: False
+=== USING CONSOLE MODE ===
+=== CALLING RUN CONSOLE MODE ===
+RunConsoleMode args: --console
+=== RUNNING AUTOMATIC DEVICE TEST ===
+
+🔍 Testing HandBrake Device Connection
+=====================================
+
+🎮 Attempting to connect to handbrake device...
+Trying control device: \\.\analogHandbrake
+❌ Control device not available (Error: 0x00000002)
+Trying fallback HID device: \\.\HID#VID_1A86&PID_6D3A#6&1b037150&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}
+✅ Successfully connected to HID device: \\.\HID#VID_1A86&PID_6D3A#6&1b037150&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}
+
+🔧 Testing configuration read...
+=== RUN CONSOLE MODE COMPLETED ===
+=== CONSOLE TEST COMPLETED - EXITING ===
+=== PROGRAM STARTED ===
+Args: 
+Environment: GUI-capable
+Force console: False, Force GUI: False
+useGui: True, isHeadless: False, forceConsole: False, forceGui: False
+=== ATTEMPTING GUI MODE ===
+=== BUILDING AVALONIA APP ===
+=== STARTING WITH CLASSIC DESKTOP LIFETIME ===
+=== APP INITIALIZE STARTED ===
+=== APP INITIALIZE COMPLETED ===
+=== FRAMEWORK INITIALIZATION STARTED ===
+=== CREATING MAIN WINDOW ===
+=== MainWindow constructor called ===
+=== LOADING XAML ===
+=== XAML loaded ===
+=== EVENT HANDLERS REGISTERED ===
+=== MainWindow constructor completed ===
+=== MAIN WINDOW CREATED ===
+=== FRAMEWORK INITIALIZATION COMPLETED ===
+=== ONOPENED OVERRIDE CALLED ===
+=== INITIALIZE WINDOW STARTED ===
+=== CHECKING CONTROLS AVAILABILITY ===
+DebugLogTextBox: False
+DeadzoneSlider: False
+SensitivitySlider: False
+ConnectionStatusText: False
+=== INITIALIZING DEBUG LOGGER ===
+=== DEBUG LOGGER INITIALIZATION FAILED ===
+=== BINDING SLIDER EVENTS ===
+DeadzoneSlider is null - cannot bind event
+SensitivitySlider is null - cannot bind event
+=== CALLING OPEN DEVICE ===
+=== OPEN DEVICE COMPLETED ===
+=== CALLING REFRESH CONFIGURATION ===
+=== REFRESH CONFIGURATION COMPLETED ===
+=== VIRTUAL DEVICE NOT ENABLED ===
+=== INITIALIZE WINDOW COMPLETED SUCCESSFULLY ===
+=== INITIALIZE WINDOW STARTED ===
+=== CHECKING CONTROLS AVAILABILITY ===
+DebugLogTextBox: False
+DeadzoneSlider: False
+SensitivitySlider: False
+ConnectionStatusText: False
+=== INITIALIZING DEBUG LOGGER ===
+=== DEBUG LOGGER INITIALIZATION FAILED ===
+=== BINDING SLIDER EVENTS ===
+DeadzoneSlider is null - cannot bind event
+SensitivitySlider is null - cannot bind event
+=== CALLING OPEN DEVICE ===
+=== OPEN DEVICE COMPLETED ===
+=== CALLING REFRESH CONFIGURATION ===
+=== REFRESH CONFIGURATION COMPLETED ===
+=== VIRTUAL DEVICE NOT ENABLED ===
+=== INITIALIZE WINDOW COMPLETED SUCCESSFULLY ===
+=== APPLICATION EXITED NORMALLY ===
